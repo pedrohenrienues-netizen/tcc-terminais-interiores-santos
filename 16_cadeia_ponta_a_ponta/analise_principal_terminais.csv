@@ -1,0 +1,90 @@
+cenario,tarifa,terminal,serra,teu_sentido
+"do zero, CAPEX x0.5","0,8",Hortolândia,1,56092.73479144169
+"do zero, CAPEX x0.5","0,8",Itirapina,1,49061.55816140575
+"do zero, CAPEX x1","0,8",Limeira,1,93384.21047752455
+"do zero, CAPEX x1.5","0,8",Limeira,1,93384.21047752455
+"do zero, CAPEX x0.5, Mairinque 4/dia","0,8",Itirapina,1,48901.735776299785
+"do zero, CAPEX x0.5, Mairinque 4/dia","0,8",Paulínia,1,50036.5289208762
+"do zero, CAPEX x0.5, Mairinque 2/dia","0,8",Itirapina,1,49061.558161405745
+"do zero, CAPEX x0.5, Mairinque 2/dia","0,8",Jundiaí,0,56777.499970122466
+"do zero, CAPEX x0.5, Mairinque 1/dia","0,8",Jundiaí,0,99840.00000000001
+3 atuais,"0,8",Jundiaí,0,8603.01930369275
+3 atuais,"0,8",Sumaré,1,57652.871310156646
+3 atuais,"0,8",Paulínia,1,47245.26276204634
+"3 atuais, Mairinque 2/dia","0,8",Jundiaí,0,56304.91676479197
+"3 atuais, Mairinque 2/dia","0,8",Sumaré,1,48324.6452526423
+"3 atuais, Mairinque 2/dia","0,8",Paulínia,1,1595.3547473576941
+3 atuais + Rio Claro,"0,8",Jundiaí,0,8603.01930369275
+3 atuais + Rio Claro,"0,8",Rio Claro,1,50000.8716710501
+3 atuais + Rio Claro,"0,8",Sumaré,1,9498.87845879138
+3 atuais + Rio Claro,"0,8",Paulínia,1,45405.504320825305
+"3 atuais + Rio Claro, Mairinque 2/dia","0,8",Jundiaí,0,57455.80173776224
+"3 atuais + Rio Claro, Mairinque 2/dia","0,8",Rio Claro,1,48539.82988403153
+"3 atuais + Rio Claro, Mairinque 2/dia","0,8",Sumaré,1,1220.34773086301
+"3 atuais + Rio Claro, Mairinque 2/dia","0,8",Paulínia,1,159.82238510545386
+3 atuais + Itirapina,"0,8",Itirapina,1,48189.77768696961
+3 atuais + Itirapina,"0,8",Jundiaí,0,8603.01930369275
+3 atuais + Itirapina,"0,8",Sumaré,1,11199.601949246731
+3 atuais + Itirapina,"0,8",Paulínia,1,45515.87481445045
+"3 atuais + Itirapina, Mairinque 2/dia","0,8",Itirapina,1,47361.401584761086
+"3 atuais + Itirapina, Mairinque 2/dia","0,8",Jundiaí,0,55919.05813152824
+"3 atuais + Itirapina, Mairinque 2/dia","0,8",Sumaré,1,2398.7760301334497
+"3 atuais + Itirapina, Mairinque 2/dia","0,8",Paulínia,1,159.82238510545386
+3 atuais + Santa Gertrudes,"0,8",Jundiaí,0,8603.01930369275
+3 atuais + Santa Gertrudes,"0,8",Santa Gertrudes,1,49226.90015170055
+3 atuais + Santa Gertrudes,"0,8",Sumaré,1,10272.849978140932
+3 atuais + Santa Gertrudes,"0,8",Paulínia,1,45405.504320825305
+"3 atuais + Santa Gertrudes, Mairinque 2/dia","0,8",Jundiaí,0,57455.80173776224
+"3 atuais + Santa Gertrudes, Mairinque 2/dia","0,8",Santa Gertrudes,1,48229.40542730499
+"3 atuais + Santa Gertrudes, Mairinque 2/dia","0,8",Sumaré,1,1530.7721875895522
+"3 atuais + Santa Gertrudes, Mairinque 2/dia","0,8",Paulínia,1,159.82238510545386
+3 atuais + Limeira,"0,8",Jundiaí,0,8603.01930369275
+3 atuais + Limeira,"0,8",Limeira,1,52735.30166637993
+3 atuais + Limeira,"0,8",Sumaré,1,7625.101133105484
+3 atuais + Limeira,"0,8",Paulínia,1,44537.73127271757
+"3 atuais + Limeira, Mairinque 2/dia","0,8",Jundiaí,0,56810.61068687473
+"3 atuais + Limeira, Mairinque 2/dia","0,8",Limeira,1,49920.0
+"do zero, CAPEX x0.5",teto,Rio Claro,1,50597.4039844769
+"do zero, CAPEX x0.5",teto,Paulínia,1,46436.26551689246
+"do zero, CAPEX x1",teto,Limeira,1,79309.98552477133
+"do zero, CAPEX x1.5",teto,Americana,1,89872.93660870663
+"do zero, CAPEX x0.5, Mairinque 4/dia",teto,Rio Claro,1,50597.40398447695
+"do zero, CAPEX x0.5, Mairinque 4/dia",teto,Paulínia,1,46436.265516892585
+"do zero, CAPEX x0.5, Mairinque 2/dia",teto,Rio Claro,1,49920.0
+"do zero, CAPEX x0.5, Mairinque 1/dia",teto,Jundiaí,0,85775.71708242927
+3 atuais,teto,Jundiaí,0,1097.6025295137267
+3 atuais,teto,Sumaré,1,52125.40998814653
+3 atuais,teto,Paulínia,1,43976.09158905334
+"3 atuais, Mairinque 2/dia",teto,Jundiaí,0,38020.04467448069
+"3 atuais, Mairinque 2/dia",teto,Sumaré,1,44771.08725518619
+"3 atuais, Mairinque 2/dia",teto,Paulínia,1,5148.912744813829
+3 atuais + Rio Claro,teto,Jundiaí,0,1097.6025295137267
+3 atuais + Rio Claro,teto,Rio Claro,1,49324.40303690996
+3 atuais + Rio Claro,teto,Sumaré,1,6085.325373960189
+3 atuais + Rio Claro,teto,Paulínia,1,41623.94109049939
+"3 atuais + Rio Claro, Mairinque 2/dia",teto,Jundiaí,0,40811.284401402314
+"3 atuais + Rio Claro, Mairinque 2/dia",teto,Rio Claro,1,48160.908411796045
+"3 atuais + Rio Claro, Mairinque 2/dia",teto,Sumaré,1,1599.2692030985058
+"3 atuais + Rio Claro, Mairinque 2/dia",teto,Paulínia,1,159.82238510545386
+3 atuais + Itirapina,teto,Itirapina,1,44975.26024964632
+3 atuais + Itirapina,teto,Jundiaí,0,1097.6025295137267
+3 atuais + Itirapina,teto,Sumaré,1,10277.245477788625
+3 atuais + Itirapina,teto,Paulínia,1,41788.2841523984
+"3 atuais + Itirapina, Mairinque 2/dia",teto,Itirapina,1,44975.26024964632
+"3 atuais + Itirapina, Mairinque 2/dia",teto,Jundiaí,0,40785.294063113884
+"3 atuais + Itirapina, Mairinque 2/dia",teto,Sumaré,1,4784.917365248211
+"3 atuais + Itirapina, Mairinque 2/dia",teto,Paulínia,1,159.82238510545386
+3 atuais + Santa Gertrudes,teto,Jundiaí,0,1097.6025295137267
+3 atuais + Santa Gertrudes,teto,Santa Gertrudes,1,49114.56686345159
+3 atuais + Santa Gertrudes,teto,Sumaré,1,6295.161547418551
+3 atuais + Santa Gertrudes,teto,Paulínia,1,41623.9410904994
+"3 atuais + Santa Gertrudes, Mairinque 2/dia",teto,Jundiaí,0,40076.75363151432
+"3 atuais + Santa Gertrudes, Mairinque 2/dia",teto,Santa Gertrudes,1,47607.94892372325
+"3 atuais + Santa Gertrudes, Mairinque 2/dia",teto,Sumaré,1,2312.051076276754
+3 atuais + Limeira,teto,Jundiaí,0,1097.6025295137267
+3 atuais + Limeira,teto,Limeira,1,52116.10974922476
+3 atuais + Limeira,teto,Sumaré,1,3212.5273935352757
+3 atuais + Limeira,teto,Paulínia,1,41257.65847331241
+"3 atuais + Limeira, Mairinque 2/dia",teto,Jundiaí,0,39741.795569678536
+"3 atuais + Limeira, Mairinque 2/dia",teto,Limeira,1,49242.772204541296
+"3 atuais + Limeira, Mairinque 2/dia",teto,Sumaré,1,677.2277954587078

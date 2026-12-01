@@ -1,0 +1,10 @@
+# Dados brutos e derivados grandes (nao versionados; ver README)
+RAW/
+*/matrizes_od_2025_2050_referencia-filtro-*/
+cache/
+**/cache*/
+venv*/
+__pycache__/
+*.pkl
+*.zip
+*.shp

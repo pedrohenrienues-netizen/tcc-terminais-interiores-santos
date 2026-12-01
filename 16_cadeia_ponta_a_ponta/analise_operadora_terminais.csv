@@ -1,0 +1,75 @@
+cenario,tarifa,terminal,serra,teu_sentido,trens_dia
+"do zero, CAPEX x0.5, sem limite",teto,Rio Claro,Mairinque (Rumo),50597.40398447695,2.0271395827114165
+"do zero, CAPEX x0.5, sem limite",teto,Paulínia,Mairinque (Rumo),46436.265516892585,1.8604273043626838
+"do zero, CAPEX x1, sem limite",teto,Limeira,Mairinque (Rumo),79309.98552477134,3.177483394421929
+"do zero, CAPEX x1.5, sem limite",teto,Americana,Mairinque (Rumo),89872.93660870666,3.6006785500283116
+"do zero, CAPEX x0.5, 4 trem/dia em cada serra",teto,Rio Claro,Mairinque (Rumo),50597.40398447695,2.0271395827114165
+"do zero, CAPEX x0.5, 4 trem/dia em cada serra",teto,Paulínia,Mairinque (Rumo),46436.265516892585,1.8604273043626838
+"do zero, CAPEX x0.5, 2 trem/dia em cada serra",teto,Rio Claro,Mairinque (Rumo),49919.999999999876,1.9999999999999951
+"do zero, CAPEX x0.5, cremalheira 1/dia, Mairinque sem limite",teto,Rio Claro,Mairinque (Rumo),50597.40398447695,2.0271395827114165
+"do zero, CAPEX x0.5, cremalheira 1/dia, Mairinque sem limite",teto,Paulínia,Mairinque (Rumo),46436.265516892585,1.8604273043626838
+"3 atuais, sem limite",teto,Jundiaí,Cremalheira (MRS),1097.6025295137267,0.04397446031705636
+"3 atuais, sem limite",teto,Sumaré,Mairinque (Rumo),52125.40998814653,2.088357771960999
+"3 atuais, sem limite",teto,Paulínia,Mairinque (Rumo),43976.09158905334,1.7618626437922014
+"3 atuais, 2 trens/dia em cada serra",teto,Jundiaí,Cremalheira (MRS),38020.044674480705,1.5232389693301565
+"3 atuais, 2 trens/dia em cada serra",teto,Sumaré,Mairinque (Rumo),44771.08725518619,1.7937134316981647
+"3 atuais, 2 trens/dia em cada serra",teto,Paulínia,Mairinque (Rumo),5148.912744813819,0.2062865683018357
+"3 atuais + Rio Claro, sem limite",teto,Jundiaí,Cremalheira (MRS),1097.6025295137267,0.04397446031705636
+"3 atuais + Rio Claro, sem limite",teto,Rio Claro,Mairinque (Rumo),49324.40303690996,1.9761379421838925
+"3 atuais + Rio Claro, sem limite",teto,Sumaré,Mairinque (Rumo),6085.325373960189,0.24380309991827678
+"3 atuais + Rio Claro, sem limite",teto,Paulínia,Mairinque (Rumo),41623.94109049939,1.6676258449719308
+"3 atuais + Rio Claro, 2 trens/dia em cada serra",teto,Jundiaí,Cremalheira (MRS),40811.284401402314,1.6350674840305415
+"3 atuais + Rio Claro, 2 trens/dia em cada serra",teto,Rio Claro,Mairinque (Rumo),48160.908411796045,1.9295235741905468
+"3 atuais + Rio Claro, 2 trens/dia em cada serra",teto,Sumaré,Mairinque (Rumo),1599.2692030985036,0.06407328538054902
+"3 atuais + Rio Claro, 2 trens/dia em cada serra",teto,Paulínia,Mairinque (Rumo),159.82238510545386,0.0064031404289044015
+"3 atuais + Santa Gertrudes, sem limite",teto,Jundiaí,Cremalheira (MRS),1097.6025295137267,0.04397446031705636
+"3 atuais + Santa Gertrudes, sem limite",teto,Santa Gertrudes,Mairinque (Rumo),49114.56686345159,1.9677310442087976
+"3 atuais + Santa Gertrudes, sem limite",teto,Sumaré,Mairinque (Rumo),6295.161547418551,0.25220999789337145
+"3 atuais + Santa Gertrudes, sem limite",teto,Paulínia,Mairinque (Rumo),41623.9410904994,1.667625844971931
+"3 atuais + Santa Gertrudes, 2 trens/dia em cada serra",teto,Jundiaí,Cremalheira (MRS),40076.75363151432,1.6056391679292596
+"3 atuais + Santa Gertrudes, 2 trens/dia em cada serra",teto,Santa Gertrudes,Mairinque (Rumo),47607.94892372325,1.9073697485466046
+"3 atuais + Santa Gertrudes, 2 trens/dia em cada serra",teto,Sumaré,Mairinque (Rumo),2312.051076276752,0.09263025145339551
+"3 atuais + Limeira, sem limite",teto,Jundiaí,Cremalheira (MRS),1097.6025295137267,0.04397446031705636
+"3 atuais + Limeira, sem limite",teto,Limeira,Mairinque (Rumo),52116.10974922476,2.0879851662349664
+"3 atuais + Limeira, sem limite",teto,Sumaré,Mairinque (Rumo),3212.5273935352757,0.12870702698458636
+"3 atuais + Limeira, sem limite",teto,Paulínia,Mairinque (Rumo),41257.65847331241,1.6529510606295037
+"3 atuais + Limeira, 2 trens/dia em cada serra",teto,Jundiaí,Cremalheira (MRS),39741.795569678536,1.5922193737851977
+"3 atuais + Limeira, 2 trens/dia em cada serra",teto,Limeira,Mairinque (Rumo),49242.772204541296,1.9728674761434815
+"3 atuais + Limeira, 2 trens/dia em cada serra",teto,Sumaré,Mairinque (Rumo),677.2277954587078,0.02713252385651874
+"do zero, CAPEX x0.5, sem limite",-20%,Hortolândia,Mairinque (Rumo),56092.734791441704,2.247305079785325
+"do zero, CAPEX x0.5, sem limite",-20%,Itirapina,Mairinque (Rumo),49061.55816140575,1.9656072981332433
+"do zero, CAPEX x1, sem limite",-20%,Limeira,Mairinque (Rumo),93384.21047752455,3.741354586439285
+"do zero, CAPEX x1.5, sem limite",-20%,Limeira,Mairinque (Rumo),93384.21047752455,3.741354586439285
+"do zero, CAPEX x0.5, 4 trem/dia em cada serra",-20%,Itirapina,Mairinque (Rumo),48901.735776299785,1.9592041577043182
+"do zero, CAPEX x0.5, 4 trem/dia em cada serra",-20%,Paulínia,Mairinque (Rumo),50036.5289208762,2.004668626637668
+"do zero, CAPEX x0.5, 2 trem/dia em cada serra",-20%,Itirapina,Mairinque (Rumo),49061.558161405956,1.9656072981332515
+"do zero, CAPEX x0.5, 2 trem/dia em cada serra",-20%,Jundiaí,Cremalheira (MRS),49920.0,2.0
+"do zero, CAPEX x0.5, cremalheira 1/dia, Mairinque sem limite",-20%,Hortolândia,Mairinque (Rumo),56092.73479144169,2.247305079785324
+"do zero, CAPEX x0.5, cremalheira 1/dia, Mairinque sem limite",-20%,Itirapina,Mairinque (Rumo),49061.55816140575,1.9656072981332433
+"3 atuais, sem limite",-20%,Jundiaí,Cremalheira (MRS),8603.01930369275,0.3446722477441006
+"3 atuais, sem limite",-20%,Sumaré,Mairinque (Rumo),57652.871310156646,2.309810549285122
+"3 atuais, sem limite",-20%,Paulínia,Mairinque (Rumo),47245.26276204634,1.8928390529666002
+"3 atuais, 2 trens/dia em cada serra",-20%,Jundiaí,Cremalheira (MRS),49920.0,2.0
+"3 atuais, 2 trens/dia em cada serra",-20%,Sumaré,Mairinque (Rumo),43170.228532782174,1.729576463653132
+"3 atuais, 2 trens/dia em cada serra",-20%,Paulínia,Mairinque (Rumo),6749.771467217832,0.2704235363468683
+"3 atuais + Rio Claro, sem limite",-20%,Jundiaí,Cremalheira (MRS),8603.01930369275,0.3446722477441006
+"3 atuais + Rio Claro, sem limite",-20%,Rio Claro,Mairinque (Rumo),50000.8716710501,2.003240050923482
+"3 atuais + Rio Claro, sem limite",-20%,Sumaré,Mairinque (Rumo),9498.87845879138,0.3805640408169623
+"3 atuais + Rio Claro, sem limite",-20%,Paulínia,Mairinque (Rumo),45405.504320825305,1.8191307820843472
+"3 atuais + Rio Claro, 2 trens/dia em cada serra",-20%,Jundiaí,Cremalheira (MRS),49919.99999999999,1.9999999999999998
+"3 atuais + Rio Claro, 2 trens/dia em cada serra",-20%,Rio Claro,Mairinque (Rumo),48342.47969361125,1.9367980646478864
+"3 atuais + Rio Claro, 2 trens/dia em cada serra",-20%,Sumaré,Mairinque (Rumo),1577.5203063887425,0.06320193535211308
+"3 atuais + Santa Gertrudes, sem limite",-20%,Jundiaí,Cremalheira (MRS),8603.01930369275,0.3446722477441006
+"3 atuais + Santa Gertrudes, sem limite",-20%,Santa Gertrudes,Mairinque (Rumo),49226.90015170055,1.972231576590567
+"3 atuais + Santa Gertrudes, sem limite",-20%,Sumaré,Mairinque (Rumo),10272.849978140932,0.4115725151498771
+"3 atuais + Santa Gertrudes, sem limite",-20%,Paulínia,Mairinque (Rumo),45405.504320825305,1.8191307820843472
+"3 atuais + Santa Gertrudes, 2 trens/dia em cada serra",-20%,Jundiaí,Cremalheira (MRS),49920.0,2.0
+"3 atuais + Santa Gertrudes, 2 trens/dia em cada serra",-20%,Santa Gertrudes,Mairinque (Rumo),48040.79455600152,1.9247113203526252
+"3 atuais + Santa Gertrudes, 2 trens/dia em cada serra",-20%,Sumaré,Mairinque (Rumo),1879.2054439984709,0.07528867964737464
+"3 atuais + Limeira, sem limite",-20%,Jundiaí,Cremalheira (MRS),8603.01930369275,0.3446722477441006
+"3 atuais + Limeira, sem limite",-20%,Limeira,Mairinque (Rumo),52735.30166637993,2.112792534710734
+"3 atuais + Limeira, sem limite",-20%,Sumaré,Mairinque (Rumo),7625.101133105484,0.3054928338583928
+"3 atuais + Limeira, sem limite",-20%,Paulínia,Mairinque (Rumo),44537.73127271757,1.784364233682595
+"3 atuais + Limeira, 2 trens/dia em cada serra",-20%,Jundiaí,Cremalheira (MRS),49920.00000000001,2.0000000000000004
+"3 atuais + Limeira, 2 trens/dia em cada serra",-20%,Limeira,Mairinque (Rumo),49466.97956267886,1.9818501427355313
+"3 atuais + Limeira, 2 trens/dia em cada serra",-20%,Sumaré,Mairinque (Rumo),453.0204373211384,0.018149857264468685
