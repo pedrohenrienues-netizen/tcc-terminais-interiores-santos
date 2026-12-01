@@ -104,12 +104,12 @@ def fig_tempo():
 
 
 def fig_equilibrio():
-    km = np.linspace(50, 700, 300)
+    km = np.linspace(50, 700, 6501)   # passo de 0,1 km: empate exato
     rod = cc.TERMINAL_SANTOS_CAMINHAO + cc.frete_rod(km)
     base_fer = cc.TERMINAL_SANTOS_VAGAO + cc.TRANSBORDO_TERMINAL + cc.frete_rod(L)
     fer = base_fer + cc.frete_fer(km * 1.10)        # ferrovia ~10% mais longa que a rodovia (malha do projeto)
     fer80 = base_fer + cc.frete_fer(km * 1.10, cc.FATOR_TARIFA_PRATICADA)
-    fig, ax = plt.subplots(figsize=(9, 4.6))
+    fig, ax = plt.subplots(figsize=(9, 5.4))
     ax.plot(km, rod, color=COR_ROD, lw=2.4, label=f"Rodoviário direto (frete de mercado = piso ANTT ×{cc.FATOR_FRETE_ROD:.2f}, ida cheia + volta vazia)".replace(".", ","))
     ax.plot(km, fer80, color=COR_FER, lw=2.4, label="Trem + terminal + 10 km de caminhão (principal: 0,8 × teto MRS)")
     ax.plot(km, fer, color=COR_FER2, lw=2.2, ls="--", label="Idem, teto MRS cheio (sensibilidade)")
@@ -122,11 +122,10 @@ def fig_equilibrio():
     ax.axvline(D_ROD, color=CINZA, ls=":", lw=1)
     ax.text(D_ROD + 6, ax.get_ylim()[1] * 0.9, f"Jundiaí\n({D_ROD:.0f} km)", fontsize=8.5, color=CINZA)
     ax.axvline(400, color=CINZA, ls=":", lw=1)
-    ax.text(406, 5150, "~400 km: equilíbrio\ncitado pelo BNDES (2026)", fontsize=8.5, color=CINZA)
+    ax.text(406, 5150, "~400 km: equilíbrio\ncitado por Maia (2026)", fontsize=8.5, color=CINZA)
     ax.set_xlabel("distância rodoviária Santos → destino (km)")
     ax.set_ylabel("R$ por contêiner de 20'")
-    ax.set_title("A partir de que distância o trem compensa?", loc="left", fontweight="bold")
-    ax.legend(frameon=False, fontsize=8.5, loc="lower right")
+    ax.legend(frameon=False, fontsize=8.5, loc="upper center", bbox_to_anchor=(0.5, -0.16), ncol=1)
     fig.tight_layout()
     fig.savefig(os.path.join(FIG, "03_equilibrio_distancia.png"), dpi=200)
     plt.close(fig)

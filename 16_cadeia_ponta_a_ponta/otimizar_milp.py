@@ -61,8 +61,6 @@ def resolver(dem, c_rod, c_term, e_rod, e_term, *, fixos=None, vmin=0.0, cap=np.
     ok &= (gi + ge > 0)[:, None]                     # terminal sem par lucrativo nunca abre
     ii, ff = np.nonzero(ok)
     cands = np.unique(ii)
-    if F is not None and fixos is None:
-        pass
     pos = {c: k for k, c in enumerate(cands)}
     ci = np.array([pos[c] for c in ii])
     nx, ny = len(ii), len(cands)
